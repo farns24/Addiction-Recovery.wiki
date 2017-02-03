@@ -6,7 +6,7 @@ The Addiction Recovery App is targeted for people trying to recover from an addi
 * Accountability Buddy- A Supportive Friend acting who helps by holding the recovering user accountable for daily progress.
 * ARA - Addiction Recovery Application. A shorthand for this system
 * Recovering user - The main user of the App. One with an addiction that the user is actively trying to quit. 
-* RBS - Rails Backend Server - A Ruby on Rails implimented back end server that handles all API Requests
+* RBS - Recovery Backend Server - The back end server that handles all API Requests
 * RMA - Recovery Mobile Application - IOS and Android 
 * RW - Recovery Wearable - For Smart watches
 
@@ -17,7 +17,6 @@ The Addiction Recovery App is targeted for people trying to recover from an addi
 * Charts Generated must include times and locations of all incidents
 
 ### RBS
-* Ruby on Rails Implementation
 * Must be able to send Emails
 * Must be able to trigger events at a given time each week
 
