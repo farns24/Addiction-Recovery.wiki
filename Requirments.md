@@ -7,8 +7,8 @@ The Addiction Recovery App is targeted for people trying to recover from an addi
 * ARA - Addiction Recovery Application. A shorthand for this system
 * Recovering user - The main user of the App. One with an addiction that the user is actively trying to quit. 
 * RBS - Recovery Backend Server - The back end server that handles all API Requests
-* RMA - Recovery Mobile Application - IOS and Android 
-* RW - Recovery Wearable - For Smart watches
+* RMA - Recovery Mobile Application - Android (Available in 1.1) 
+* RW - Recovery Wearable - For Smart watches (Available in 1.1)
 
 #Functional Requirements
 
@@ -23,6 +23,8 @@ The Addiction Recovery App is targeted for people trying to recover from an addi
 ###RMA
 * Must have an screen for logging in.
 * Must have a widget for triggering events
+* When Event is triggered, User is presented with (Under Control) or (Need Help)
+* When Help is needed, User is presented with (Call Friend) (Take A walk) (Distractify)
 
 ### RW 
 * Must have a widget for triggering events.
